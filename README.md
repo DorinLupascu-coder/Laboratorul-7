@@ -1,4 +1,4 @@
-# 📚 Litera – Gestiune Biblioteca Desktop
+# 📚 Litera 
 
 ## Descrierea proiectului
 
